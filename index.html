@@ -1,17 +1,30 @@
 <!DOCTYPE html>
+ 
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Mobile Acadêmico</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RS Treinamento — Sistema Escolar</title>
+
+  <!--
+    Redirecionamento HTML:
+    content="0" → aguarda 0 segundos antes de redirecionar
+    url=         → destino do redirecionamento
+  -->
+  <meta http-equiv="refresh" content="0; url=login.html">
 </head>
 <body>
-    <!-- Título principal da página -->
-<h1>Projeto Sistema Escolar Mobile</h1>
-<!-- Parágrafo com descrição do projeto -->
-<p>Projeto desenvolvido na disciplina de Desenvolvimento Mobile.</p>
 
-<script src="js/script.js"></script>    
+  <!-- Mensagem exibida caso o redirecionamento demore -->
+  <p>Redirecionando para o login...</p>
+
+  <!--
+    Redirecionamento JavaScript como segurança extra.
+    Caso o meta tag acima não funcione, o JS garante o redirect.
+  -->
+  <script>
+    window.location.href = 'login.html';
+  </script>
+
 </body>
 </html>
